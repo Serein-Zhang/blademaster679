@@ -49,6 +49,6 @@ Here are some ideas to get you started:
 
 <!-- DAILY_QUOTE_START -->
 <div align="center">
-  <span style="font-size: 16px;">"Nothing is really work unless you would rather be doing something else." - James Matthew Barrie</span>
+  <span style="font-size: 16px;">"If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes." - Andrew Carnegie</span>
 </div>
 <!-- DAILY_QUOTE_END -->
